@@ -1,4 +1,4 @@
-import Meals from "./components/Meals";
+import Calculator from "./components/Calculator";
 
 
 const App = () => {
@@ -7,7 +7,8 @@ const App = () => {
 
       {/* <Counter /> */}
       {/* <Todo/> */}
-       <Meals/>
+       {/* <Meals/> */}
+       <Calculator/>
     </div>
   )
 }
