@@ -1,6 +1,4 @@
-import Accordion from "./components/Accordion";
-import accordion from "./utils/content.js"
-
+import Form from "./components/Form"
 
 
 const App = () => {
@@ -14,17 +12,17 @@ const App = () => {
        {/* <ToggleBackgroundColor/> */}
        {/* <HiddenSearchBar/> */}
        {/* <Testimonials/> */}
-      <div className="accordion">
+      {/* <div className="accordion">
         {accordion.map(({id, title, content}) => (
           <Accordion
           key={id}
            title={title} 
            content={content}/>
         )
-      )} 
+      )}  */}
+      {/* </div> */}
 
-  
-      </div>
+      <Form/>
 
   </div>
   )
