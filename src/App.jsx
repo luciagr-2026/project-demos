@@ -1,4 +1,4 @@
-import ToggleBackgroundColor from "./components/ToggleBackgroundColor";
+import HiddenSearchBar from "./components/HiddenSearchBar";
 
 
 const App = () => {
@@ -9,8 +9,9 @@ const App = () => {
       {/* <Todo/> */}
        {/* <Meals/> */}
        {/* <Calculator/> */}
-       <ToggleBackgroundColor/>
-    </div>
+       {/* <ToggleBackgroundColor/> */}
+       <HiddenSearchBar/>
+  </div>
   )
 }
 
