@@ -1,4 +1,4 @@
-import HiddenSearchBar from "./components/HiddenSearchBar";
+import Testimonials from "./components/Testimonials";
 
 
 const App = () => {
@@ -10,7 +10,8 @@ const App = () => {
        {/* <Meals/> */}
        {/* <Calculator/> */}
        {/* <ToggleBackgroundColor/> */}
-       <HiddenSearchBar/>
+       {/* <HiddenSearchBar/> */}
+       <Testimonials/>
   </div>
   )
 }
