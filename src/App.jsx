@@ -1,4 +1,4 @@
-import Calculator from "./components/Calculator";
+import ToggleBackgroundColor from "./components/ToggleBackgroundColor";
 
 
 const App = () => {
@@ -8,7 +8,8 @@ const App = () => {
       {/* <Counter /> */}
       {/* <Todo/> */}
        {/* <Meals/> */}
-       <Calculator/>
+       {/* <Calculator/> */}
+       <ToggleBackgroundColor/>
     </div>
   )
 }
